@@ -5,7 +5,7 @@ Despite working with commands of AWS CLI, I was not able to access the external 
 
 ### Prerequisites 
 
-### To implement the functionality below are the prerequisites:
+## To implement the functionality below are the prerequisites:
 
 Install AWS CLI in the machine from where you want to transfer data. 
 
@@ -29,15 +29,15 @@ Default output format [JSON]: JSON
 
 
 
-### Test AWS S3 bucket connection 
+## Test AWS S3 bucket connection 
 
 sudo /usr/local/bin/aws s3 ls [yourawsbucketname] --region [awsregionname] 
 
 
-### Upload using cp command for specific files 
-udo /usr/local/bin/aws s3 cp /home/sourcedirectorypath/test.txt s3://[yourawsbucketname]/[targetdirectoryname]/ 
+## Upload using cp command for specific files 
+sudo /usr/local/bin/aws s3 cp /home/sourcedirectorypath/test.txt s3://[yourawsbucketname]/[targetdirectoryname]/ 
 
-### Output 
+## Output 
 
 upload: ./test.txt to s3://[yourawsbucketname]/[targetdirectoryname]//test.txt 
 
