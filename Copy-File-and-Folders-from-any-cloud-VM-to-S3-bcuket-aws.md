@@ -8,8 +8,6 @@ Despite working with commands of AWS CLI, I was not able to access the external 
 ## To implement the functionality below are the prerequisites:
 
 Install AWS CLI in the machine from where you want to transfer data. 
-
-## Linux - Installing, updating, and uninstalling the AWS CLI version 2 on Linux - AWS Command Line Interface (amazon.com)
 https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html
 
 ## Configure IAM ROLE for Ec2 instance to access S3 bucket
